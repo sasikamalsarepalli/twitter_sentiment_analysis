@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tweet Sentiment Checker</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Tweet Sentiment Analysis</h2>
+
+    <form method="POST">
+        <textarea name="tweet" placeholder="Enter your tweet here..." required></textarea>
+        <button type="submit">Check Sentiment</button>
+    </form>
+
+    {% if result %}
+        <div class="output">
+            <h3>Sentiment: {{ result }}</h3>
+        </div>
+    {% endif %}
+</div>
+
+</body>
+</html>
